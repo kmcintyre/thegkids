@@ -1,0 +1,8 @@
+# Google's primary library for Veo 3.1 and Gemini
+google-genai
+
+# For processing your card and felt images
+Pillow
+
+# For securely loading your API Key from a .env file
+python-dotenv
